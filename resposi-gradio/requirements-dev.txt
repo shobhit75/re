@@ -1,0 +1,6 @@
+-r requirements-full.txt
+pytest
+pytest-cov
+ruff
+playwright
+pip-audit
