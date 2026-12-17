@@ -1,2 +1,3 @@
-# Temporary compatibility shim for the current Render build command.
+# Compatibility shim for the Render service's existing build command.
+# Render currently runs: pip install -r requirements.txttxt
 -r requirements.txt
